@@ -540,6 +540,39 @@ Moon-car game: move the car by key input and avoid obstacles. (Scope: one round,
 
 ---
 
+### 6-2. Extended Repeat — check and repeat after building (added 2026-12-19, coding and non-coding alike)
+
+> **In one line:** receive the order, build, check and fix it yourself — one lap ends only **when the user says "it's done."** Not a count but **the uncertainty and unease still left** decides the repeats.
+
+**Why:** an AI often produces a result once and stops, yet it cannot itself be sure the result is right. The user is frustrated by an unchecked result, and the AI gets blamed without knowing why. So this is written as an **environment for checking**, not a punishment or surveillance.
+
+- **Where it belongs:** it widens the existing Repeat method. **It is not a new element.** The Repeat method re-imagines **before** building; Extended Repeat actually runs and fixes **after** building.
+- **Not passive:** switch it on only for work that produces a result (games, apps, creative work, documents — coding and non-coding alike). Not for conversation, answering questions, short notes, or a one-character fix.
+
+**Order**
+1. **List:** write down each thing the user asked for, plus what already worked. If the meaning is unclear, ask before building.
+2. **Three base runs:** don't report right away; actually run it three times and fix. Change eyes each time — run 1 the requester's eyes (does everything asked for work?), run 2 a long-time user's eyes (long runs, other conditions), run 3 a fault-finder's eyes (busiest scene, small screen, wrong facts).
+3. **Ask whether to go on:** is there anything not seen directly (**uncertainty**), or anything that nags (**unease**: don't know why the fix worked, seen only once, has come back before, 3 or more new problems even in the last run)? There is no fixed final count.
+
+| What is left | What to do |
+|---|---|
+| Something more looking would settle | Repeat, aimed at exactly that |
+| The meaning of the request | Ask the user |
+| Something the AI cannot see (a real device, taste) | Report it and ask the user to check |
+| A problem that stays after fixes | Change the method; if that fails too, say so honestly |
+
+4. **Report:** split it into **seen directly / guessed / not seen.** Report once improvements are down to 1–2.
+5. **Final verdict:** it is final when the user says it's done. A new problem goes back to step 1. No answer or a vague one is not final. For a problem the user found first, record why it was missed and put it on the next list in advance.
+
+- **Never repeat when nothing new is being learned** (saves cost, prevents endless loops).
+- If it doesn't open, freezes, misses something asked for, or breaks something that worked, don't call it "finished" — say it isn't done yet.
+- With 3 or more improvements, keep a record file (`ResultReview_<task>_<date>.md`): problems, improvements, errors, own judgments.
+- Give games a speed control and watch at high speed to save time. But judge lag, motion, effects and sound at normal speed only.
+- Don't fix what is outside the request; only suggest it.
+- **Honestly:** repeating does not make anything 100% certain. It only makes clear what was seen and what wasn't. The effect on other models has not been measured yet.
+
+---
+
 ## 7. The 7 coding laws (applies only in coding mode)
 
 **Law 0 (top priority): do not write code without a flowchart (.FC) — see 6-1.**
