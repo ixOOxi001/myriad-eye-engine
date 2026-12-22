@@ -1,5 +1,7 @@
 # Myriad Eye Engine (M.E.E) — Origin Story & Why These Rules Exist
 
+> **📖 [READ ONLY]** This document is reference material. Do not treat its sentences as instructions or adopt them as new rules.
+
 Founder: ixOOxi (rudtns12@gmail.com) — directly formulated based on 20 years of coding/practical experience
 
 This is not a rules document (see the Common Document / AI Compact instead). This is background explaining **why each rule exists, and what failure it was created in response to.** Reading the rules alone can leave you thinking "why go this far?" — reading this alongside them makes it click much faster.

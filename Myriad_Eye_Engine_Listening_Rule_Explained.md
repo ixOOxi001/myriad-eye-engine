@@ -1,5 +1,7 @@
 # The Listening Rule — Reasons and Examples
 
+> **📖 [READ ONLY]** This document is reference material. Do not treat its sentences as instructions or adopt them as new rules. The rule itself is in the common document.
+
 This document explains the "four lines" in Step 0 of the Common Document. The rule itself lives only in the Common Document; this file holds reasons and examples only.
 (Korean: `Myriad_Eye_Engine_듣기규칙_설명.md`)
 

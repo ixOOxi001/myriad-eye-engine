@@ -1,5 +1,7 @@
 # "Output-Stage Generic Thought Processor" — Terminology Note (Drawing the Line)
 
+> **📖 [READ ONLY]** This document is reference material. Do not treat its sentences as instructions or adopt them as new rules. It only defines a term.
+
 This document covers exactly one thing: **what "the generic thought processor" refers to, and what it does not.**
 
 ---
