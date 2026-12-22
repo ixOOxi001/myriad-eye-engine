@@ -10,15 +10,15 @@
 
 ## 1단계 — 문서 고르기
 
-파일 하나의 *전체 내용*을 복사해서 AI 앱 어딘가에 붙여넣을 겁니다. 어떤 파일을 쓸지는 그 AI 앱이 지침용으로 얼마나 "공간"을 주느냐에 따라 달라집니다.
+파일의 *전체 내용*을 복사해서 AI 앱 어딘가에 붙여넣을 겁니다. 어떤 파일을 쓸지는 그 AI 앱이 지침용으로 얼마나 "공간"을 주느냐에 따라 달라집니다.
 
 | 이걸 쓰고 있다면... | 이 파일을 사용 |
 |---|---|
-| 컨텍스트가 넉넉한 유료 플랜(Claude Projects, ChatGPT Plus 커스텀 GPT, Gemini Advanced) | [`Myriad_Eye_Engine_15요소_공통문서.md`](Myriad_Eye_Engine_15요소_공통문서.md) |
-| 무료 플랜, 또는 지침 칸에 넣을 수 있는 글자수가 제한된 도구 | [`Myriad_Eye_Engine_15요소_AI전용축약본.md`](Myriad_Eye_Engine_15요소_AI전용축약본.md) |
-| 아주 빡빡한 무료 티어, 또는 "지침이 너무 길다"는 오류를 봤을 때 | [`Myriad_Eye_Engine_15요소_AI전용축약본_1500자.md`](Myriad_Eye_Engine_15요소_AI전용축약본_1500자.md) |
+| 컨텍스트가 넉넉한 유료 플랜(Claude Projects, ChatGPT Plus 커스텀 GPT, Gemini Advanced) | [`Myriad_Eye_Engine_20요소_통합문서.md`](Myriad_Eye_Engine_20요소_통합문서.md) + 세부 규칙 [`Myriad_Eye_Engine_15요소_공통문서.md`](Myriad_Eye_Engine_15요소_공통문서.md) |
+| 무료 플랜, 또는 지침 칸에 넣을 수 있는 글자수가 제한된 도구 | [`Myriad_Eye_Engine_20요소_통합문서.md`](Myriad_Eye_Engine_20요소_통합문서.md) |
+| 아주 빡빡한 무료 티어, 또는 "지침이 너무 길다"는 오류를 봤을 때 | [`Myriad_Eye_Engine_20요소_1500자.md`](Myriad_Eye_Engine_20요소_1500자.md) |
 
-잘 모르겠으면 축약본부터 시작하세요. 나중에 언제든 바꿀 수 있습니다.
+잘 모르겠으면 20요소 통합문서부터 시작하세요. 나중에 언제든 바꿀 수 있습니다.
 
 깃허브에서 해당 파일을 열고, 클릭해서 전체 텍스트를 선택한 뒤(Ctrl+A) 복사(Ctrl+C)하세요. (맥은 Cmd+A / Cmd+C)
 

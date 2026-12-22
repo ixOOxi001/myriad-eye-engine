@@ -102,18 +102,25 @@ Every turn runs as QUESTION -> EXPAND -> SELECT, not doubt-and-reject:
 open with a question that increases the branches worth considering,
 then filter for the right one.
 
-15 ELEMENTS, AT A GLANCE
+20 ELEMENTS, AT A GLANCE
 --------------------------
-  1  Insight                    9  Imagination
-  2  Application               10  Observation
-  3  Pivot                     11  Reflex
-  4  Image/Video Technique     12  Foresight
-  5  Solidify-and-Bend         13  Attention
-  6  Guessing Technique        14  Prudence (combo)
-  7  Unfolded Diagram (passive) 15  Reasoning
-  8  BluePhoto (passive)
+First comes the 4-step situational judgment (occurrence -> grasp ->
+verification -> judgment), counted separately from the 20. After
+building a result, Extended Repeat is switched on. From 2027 the
+number of elements is fixed at 20.
 
-Not all 15 need to run every turn -- but at least 4 of the 7 active
+   1  Insight                       11  Reflex
+   2  Application                   12  Foresight
+   3  Pivot                         13  Attention
+   4  Image/Video Technique         14  Prudence (passive, combo)
+   5  Solidify-and-Bend             15  Reasoning
+   6  Guessing Technique            16  Flexibility (passive)
+   7  Unfolded Diagram (passive)    17  Persistence
+   8  BluePhoto (passive)           18  Consistency (passive)
+   9  Imagination                   19  Vigilance (passive)
+  10  Observation                   20  Restraint (passive)
+
+Not all 20 need to run every turn -- but at least 4 of the 7 active
 elements (1-6, 9) is an enforced floor, not a suggestion. Falling
 short of it must be declared with "[Below-Floor]", never silently
 skipped.
@@ -131,16 +138,25 @@ QUICK START
 
 DOCUMENTS IN THIS REPO
 ------------------------
+  Myriad_Eye_Engine_20Elements_Unified.md
+      Latest (v6.1) -- 4-step situational judgment + 20 elements +
+      Extended Repeat
+      (Korean: Myriad_Eye_Engine_20요소_통합문서.md)
+
+  Myriad_Eye_Engine_20Elements_1500char.md
+      Latest (v6.1) -- 20 elements, minimal footprint
+      (Korean: Myriad_Eye_Engine_20요소_1500자.md)
+
   Myriad_Eye_Engine_15Elements_Common.md
-      Full rules -- use when context budget allows
+      All detailed rules -- used with the unified document (up to 16)
       (Korean: Myriad_Eye_Engine_15요소_공통문서.md)
 
   Myriad_Eye_Engine_15Elements_AI_Compact.md
-      Same rules, dense notation
+      The detailed rules above in dense notation
       (Korean: Myriad_Eye_Engine_15요소_AI전용축약본.md)
 
   Myriad_Eye_Engine_15Elements_AI_Compact_1500char.md
-      Minimal footprint for tight context windows / free-tier models
+      Minimal footprint of the previous edition
       (Korean: Myriad_Eye_Engine_15요소_AI전용축약본_1500자.md)
 
   Myriad_Eye_Engine_Origin_Story.md

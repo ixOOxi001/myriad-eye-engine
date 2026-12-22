@@ -10,15 +10,15 @@ This guide assumes zero technical background. If you can copy text and paste it 
 
 ## Step 1 — Pick a document
 
-You're going to copy the *entire contents* of one file and paste it somewhere in an AI app. Which file depends on how much "space" that AI app gives you for instructions.
+You're going to copy the *entire contents* of a file and paste it somewhere in an AI app. Which file depends on how much "space" that AI app gives you for instructions.
 
 | If you're using... | Use this file |
 |---|---|
-| A paid plan with a large context window (Claude Projects, ChatGPT Plus custom GPT, Gemini Advanced) | [`Myriad_Eye_Engine_15Elements_Common.md`](Myriad_Eye_Engine_15Elements_Common.md) |
-| A free plan, or a tool that limits how many characters you can paste into instructions | [`Myriad_Eye_Engine_15Elements_AI_Compact.md`](Myriad_Eye_Engine_15Elements_AI_Compact.md) |
-| A very strict free tier, or you got an error saying your instructions are too long | [`Myriad_Eye_Engine_15Elements_AI_Compact_1500char.md`](Myriad_Eye_Engine_15Elements_AI_Compact_1500char.md) |
+| A paid plan with a large context window (Claude Projects, ChatGPT Plus custom GPT, Gemini Advanced) | [`Myriad_Eye_Engine_20Elements_Unified.md`](Myriad_Eye_Engine_20Elements_Unified.md) + detailed rules [`Myriad_Eye_Engine_15Elements_Common.md`](Myriad_Eye_Engine_15Elements_Common.md) |
+| A free plan, or a tool that limits how many characters you can paste into instructions | [`Myriad_Eye_Engine_20Elements_Unified.md`](Myriad_Eye_Engine_20Elements_Unified.md) |
+| A very strict free tier, or you got an error saying your instructions are too long | [`Myriad_Eye_Engine_20Elements_1500char.md`](Myriad_Eye_Engine_20Elements_1500char.md) |
 
-Not sure? Start with the Compact version. You can always switch later.
+Not sure? Start with the 20-element unified document. You can always switch later.
 
 Open the file on GitHub, click into it, select all the text, and copy it (Ctrl+A, then Ctrl+C — or Cmd+A / Cmd+C on Mac).
 

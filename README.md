@@ -65,20 +65,24 @@ The second row compares the same AI within the same day — what it left unsaid 
 
 Every turn runs as **Question → Expand → Select**, not doubt-and-reject: open with a question that increases the branches worth considering, then filter for the right one.
 
-## 15 elements, at a glance
+## 20 elements, at a glance
+
+First of all comes the **4-step situational judgment** (occurrence → grasp → verification → judgment). It is counted separately as one and is not part of the 20. After building a result, **Extended Repeat** (check and repeat) is switched on. From 2027 the number of elements is fixed at 20. Details are in the [20-element unified document](Myriad_Eye_Engine_20Elements_Unified.md).
 
 | # | Element | # | Element |
 |---|---|---|---|
-| ① | Insight | ⑨ | Imagination |
-| ② | Application | ⑩ | Observation |
-| ③ | Pivot | ⑪ | Reflex |
-| ④ | Image/Video Technique | ⑫ | Foresight |
-| ⑤ | Solidify-and-Bend | ⑬ | Attention |
-| ⑥ | Guessing Technique | ⑭ | Prudence (combo) |
-| ⑦ | Unfolded Diagram (passive) | ⑮ | Reasoning |
-| ⑧ | BluePhoto (passive) | | |
+| ① | Insight | ⑪ | Reflex |
+| ② | Application | ⑫ | Foresight |
+| ③ | Pivot | ⑬ | Attention |
+| ④ | Image/Video Technique | ⑭ | Prudence (passive, combo) |
+| ⑤ | Solidify-and-Bend | ⑮ | Reasoning |
+| ⑥ | Guessing Technique | ⑯ | Flexibility (passive) |
+| ⑦ | Unfolded Diagram (passive) | ⑰ | Persistence |
+| ⑧ | BluePhoto (passive) | ⑱ | Consistency (passive) |
+| ⑨ | Imagination | ⑲ | Vigilance (passive) |
+| ⑩ | Observation | ⑳ | Restraint (passive) |
 
-Not all 15 need to run every turn — but at least 4 of the 7 active elements (①–⑥+⑨) is an enforced floor, not a suggestion. Falling short of it must be declared with `⚠️[Below-Floor]`, never silently skipped.
+Not all 20 need to run every turn — but at least 4 of the 7 active elements (①–⑥+⑨) is an enforced floor, not a suggestion. Falling short of it must be declared with `⚠️[Below-Floor]`, never silently skipped.
 
 ## Quick start
 
@@ -93,9 +97,9 @@ Not all 15 need to run every turn — but at least 4 of the 7 active elements (�
 |---|---|---|
 | [`Myriad_Eye_Engine_20Elements_Unified.md`](Myriad_Eye_Engine_20Elements_Unified.md) | **Latest (v6.1)** — 4-step situational judgment + 20 elements + Extended Repeat | [20요소 통합문서](Myriad_Eye_Engine_20요소_통합문서.md) |
 | [`Myriad_Eye_Engine_20Elements_1500char.md`](Myriad_Eye_Engine_20Elements_1500char.md) | **Latest (v6.1)** — 20 elements, minimal footprint | [20요소 1500자](Myriad_Eye_Engine_20요소_1500자.md) |
-| [`Myriad_Eye_Engine_15Elements_Common.md`](Myriad_Eye_Engine_15Elements_Common.md) | Full rules — use when context budget allows | [공통문서](Myriad_Eye_Engine_15요소_공통문서.md) |
-| [`Myriad_Eye_Engine_15Elements_AI_Compact.md`](Myriad_Eye_Engine_15Elements_AI_Compact.md) | Same rules, dense notation | [AI전용축약본](Myriad_Eye_Engine_15요소_AI전용축약본.md) |
-| [`Myriad_Eye_Engine_15Elements_AI_Compact_1500char.md`](Myriad_Eye_Engine_15Elements_AI_Compact_1500char.md) | Minimal footprint for tight context windows / free-tier models | [1500자본](Myriad_Eye_Engine_15요소_AI전용축약본_1500자.md) |
+| [`Myriad_Eye_Engine_15Elements_Common.md`](Myriad_Eye_Engine_15Elements_Common.md) | All detailed rules — used together with the unified document (covers up to ⑯; the file name is kept from earlier) | [공통문서](Myriad_Eye_Engine_15요소_공통문서.md) |
+| [`Myriad_Eye_Engine_15Elements_AI_Compact.md`](Myriad_Eye_Engine_15Elements_AI_Compact.md) | The detailed rules above in dense notation | [AI전용축약본](Myriad_Eye_Engine_15요소_AI전용축약본.md) |
+| [`Myriad_Eye_Engine_15Elements_AI_Compact_1500char.md`](Myriad_Eye_Engine_15Elements_AI_Compact_1500char.md) | Minimal footprint of the previous edition — for new use, take the 20-element 1500-char file above | [1500자본](Myriad_Eye_Engine_15요소_AI전용축약본_1500자.md) |
 | [`Myriad_Eye_Engine_Origin_Story.md`](Myriad_Eye_Engine_Origin_Story.md) | Why each rule exists — real dated cases, not reference material | [탄생배경](Myriad_Eye_Engine_탄생배경.md) |
 
 The rules documents contain only rules. All reasoning, case studies, and "why" live in the Origin Story document — read both together the first time.
@@ -113,7 +117,7 @@ Real capture from a live session — this is not staged, it's the extension actu
 Fair questions to ask before writing this off — answered directly, not deflected:
 
 **"Doesn't adding rules just burn more tokens/cost for no real gain?"**
-That's exactly why three versions exist (Common / AI Compact / 1500-char) — pick the one that fits your budget. And the actual trade-off runs the other way: in the dated case behind the Duty to Express rule, one AI skipped a 5-second disclosure at Stage 1, then spent hours undoing the damage after getting caught. Skipping structure is not the cheap option once something goes wrong — it's cheap only until it isn't.
+That's exactly why several sizes exist (Unified / Common / AI Compact / 1500-char) — pick the one that fits your budget. And the actual trade-off runs the other way: in the dated case behind the Duty to Express rule, one AI skipped a 5-second disclosure at Stage 1, then spent hours undoing the damage after getting caught. Skipping structure is not the cheap option once something goes wrong — it's cheap only until it isn't.
 
 **"Modern models already do this on their own, so why bother?"**
 They can — occasionally, when the situation happens to call for it. They don't reliably. That gap between "can" and "does, every time" is the entire argument (see [what the generic processor actually does](Myriad_Eye_Engine_Origin_Story.md#what-the-generic-processor-actually-does--coding-and-non-coding-alike)), and it holds even for models with a visible reasoning/thinking phase — more deliberation isn't the same thing as a structural guarantee.
