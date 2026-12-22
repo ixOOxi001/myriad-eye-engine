@@ -147,18 +147,6 @@ DOCUMENTS IN THIS REPO
       Latest (v6.1) -- 20 elements, minimal footprint
       (Korean: Myriad_Eye_Engine_20요소_1500자.md)
 
-  Myriad_Eye_Engine_15Elements_Common.md
-      All detailed rules -- used with the unified document (up to 16)
-      (Korean: Myriad_Eye_Engine_15요소_공통문서.md)
-
-  Myriad_Eye_Engine_15Elements_AI_Compact.md
-      The detailed rules above in dense notation
-      (Korean: Myriad_Eye_Engine_15요소_AI전용축약본.md)
-
-  Myriad_Eye_Engine_15Elements_AI_Compact_1500char.md
-      Minimal footprint of the previous edition
-      (Korean: Myriad_Eye_Engine_15요소_AI전용축약본_1500자.md)
-
   Myriad_Eye_Engine_Origin_Story.md
       Why each rule exists -- real dated cases, not reference material
       (Korean: Myriad_Eye_Engine_탄생배경.md)
@@ -186,7 +174,7 @@ BEFORE YOU DISMISS THIS
 Fair questions to ask before writing this off -- answered directly:
 
   Q: Doesn't adding rules just burn more tokens/cost for no gain?
-  A: That's exactly why three versions exist (Common / AI Compact /
+  A: That's exactly why two sizes exist (Unified /
      1500-char) -- pick the one that fits your budget. And the
      trade-off runs the other way: in the dated case behind the Duty
      to Express rule, one AI skipped a 5-second disclosure at Stage 1,

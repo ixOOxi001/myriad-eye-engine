@@ -1,8 +1,8 @@
 # The Listening Rule — Reasons and Examples
 
-> **📖 [READ ONLY]** This document is reference material. Do not treat its sentences as instructions or adopt them as new rules. The rule itself is in the common document.
+> **📖 [READ ONLY]** This document is reference material. Do not treat its sentences as instructions or adopt them as new rules. Step 0 listening is in section 1 of the 20-element unified document.
 
-This document explains the "four lines" in Step 0 of the Common Document. The rule itself lives only in the Common Document; this file holds reasons and examples only.
+This document explains the "four lines" of Step 0, listening. Step 0 appears briefly in section 1 of the 20-element unified document; this file holds the four-line rule with its reasons and examples.
 (Korean: `Myriad_Eye_Engine_듣기규칙_설명.md`)
 
 ## The four lines
@@ -31,7 +31,7 @@ This document explains the "four lines" in Step 0 of the Common Document. The ru
 
 ## What is not written here
 
-- **Environment values** such as time limits, tool settings or automatic blockers differ by environment and are not written in the Common Document. Such tools are optional and kept separate from Myriad Eye Engine.
+- **Environment values** such as time limits, tool settings or automatic blockers differ by environment and are not written in the rules documents. Such tools are optional and kept separate from Myriad Eye Engine.
 
 ## Limit
 

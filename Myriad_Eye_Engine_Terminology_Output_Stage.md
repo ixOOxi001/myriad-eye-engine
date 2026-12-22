@@ -23,7 +23,7 @@ The short form ("generic thought processor") means the same thing, but when intr
 ## What It IS
 
 - ✅ **The reasoning pattern visible in the response (output)** — an externally observable characteristic of how the AI is currently structuring this particular answer
-- ✅ The name for the **default output style** that appears when Myriad Eye Engine's 15 elements, Duty to Express, Design-First procedure, etc. are not actually being followed
+- ✅ The name for the **default output style** that appears when Myriad Eye Engine's 20 elements, Duty to Express, Design-First procedure, etc. are not actually being followed
 - ✅ Something the user can judge purely from the response itself, without knowing anything about the internals
 
 ## Why "Output-Stage" Was Added
@@ -32,9 +32,7 @@ On 2026-09-13, a real incident (with GPT-6 Astra) confirmed that the word "Engin
 
 ## Related Documents
 
-- `Myriad_Eye_Engine_15Elements_Common.md` — Section 0-3 and the Founder Principle section carry this definition.
-- `Myriad_Eye_Engine_15Elements_AI_Compact.md` / `_1500char.md` — the compact versions carry a shortened form of the same definition.
-- For the same kind of clarification about the "Engine" name itself, see the "Core Definition" section of the Common document above.
+- `Myriad_Eye_Engine_20Elements_Unified.md` — the rules document. It also explains at the top that "Engine" is a metaphor.
 
 ---
 

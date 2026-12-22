@@ -14,7 +14,7 @@ You're going to copy the *entire contents* of a file and paste it somewhere in a
 
 | If you're using... | Use this file |
 |---|---|
-| A paid plan with a large context window (Claude Projects, ChatGPT Plus custom GPT, Gemini Advanced) | [`Myriad_Eye_Engine_20Elements_Unified.md`](Myriad_Eye_Engine_20Elements_Unified.md) + detailed rules [`Myriad_Eye_Engine_15Elements_Common.md`](Myriad_Eye_Engine_15Elements_Common.md) |
+| A paid plan with a large context window (Claude Projects, ChatGPT Plus custom GPT, Gemini Advanced) | [`Myriad_Eye_Engine_20Elements_Unified.md`](Myriad_Eye_Engine_20Elements_Unified.md) |
 | A free plan, or a tool that limits how many characters you can paste into instructions | [`Myriad_Eye_Engine_20Elements_Unified.md`](Myriad_Eye_Engine_20Elements_Unified.md) |
 | A very strict free tier, or you got an error saying your instructions are too long | [`Myriad_Eye_Engine_20Elements_1500char.md`](Myriad_Eye_Engine_20Elements_1500char.md) |
 
@@ -39,7 +39,7 @@ If your tool truly has no such field (some very simple chat widgets don't), past
 
 ## Step 3 — Paste and save
 
-Paste the entire file contents into that box, exactly as-is. Don't summarize it, don't translate it, don't edit it down further — the compact/1500-char versions are already as short as they can safely go. Save/apply the settings.
+Paste the entire file contents into that box, exactly as-is. Don't summarize it, don't translate it, don't edit it down further — the 1500-char version is already as short as it can safely go. Save/apply the settings.
 
 ## Step 4 — Check that it's working
 
@@ -66,10 +66,10 @@ If you want a second opinion on whether an AI's `[Verify]` output looks legitima
 Only once per AI app, if that app has a persistent instructions field (Project instructions, Custom Instructions, a Gem, etc.) — it then applies automatically to every new conversation in that project/Gem. If your tool has no such field, yes, you'd need to paste it at the start of each new chat.
 
 **Will this make the AI slower or worse at normal tasks?**
-It adds some length to what the AI has to read before your actual message, which costs a small amount of processing overhead — this is exactly why the compact and 1500-char versions exist, to keep that cost low for tighter setups. It does not restrict what the AI can help with.
+It adds some length to what the AI has to read before your actual message, which costs a small amount of processing overhead — this is exactly why the 1500-char version exists, to keep that cost low for tighter setups. It does not restrict what the AI can help with.
 
 **Can I edit the rules to fit my own preferences?**
 Yes — nothing stops you from adapting it. Just know that the version-controlled files in this repo are the ones that get updated and fixed going forward; a personally-edited copy won't automatically get those updates.
 
 **Which AI works best with this?**
-It's designed to be model-agnostic (see the Origin Story for why), and has been used across Claude, Gemini, GPT, GenSpark, and Verdent in practice. Results can vary by model — if one doesn't seem to hold the rules well, try the fuller Common document instead of the compact one, since more explicit detail sometimes helps weaker or smaller models follow through.
+It's designed to be model-agnostic (see the Origin Story for why), and has been used across Claude, Gemini, GPT, GenSpark, and Verdent in practice. Results can vary by model — if one doesn't seem to hold the rules well, try the fuller 20-element unified document instead of the 1500-char one, since more explicit detail sometimes helps weaker or smaller models follow through.

@@ -142,18 +142,6 @@ AI 안전장치를 우회하거나 무력화하지 않습니다 -- 판단 품질
       최신(v6.1) -- 20요소 최소 분량
       (영문: Myriad_Eye_Engine_20Elements_1500char.md)
 
-  Myriad_Eye_Engine_15요소_공통문서.md
-      세부 규칙 전체 -- 통합문서와 같이 씁니다(16번까지 담음)
-      (영문: Myriad_Eye_Engine_15Elements_Common.md)
-
-  Myriad_Eye_Engine_15요소_AI전용축약본.md
-      위 세부 규칙의 밀도 높은 표기
-      (영문: Myriad_Eye_Engine_15Elements_AI_Compact.md)
-
-  Myriad_Eye_Engine_15요소_AI전용축약본_1500자.md
-      이전 판의 최소 분량
-      (영문: Myriad_Eye_Engine_15Elements_AI_Compact_1500char.md)
-
   Myriad_Eye_Engine_탄생배경.md
       각 규칙이 왜 생겼는지 -- 참고자료가 아닌 실제 날짜 사례
       (영문: Myriad_Eye_Engine_Origin_Story.md)
@@ -179,7 +167,7 @@ honesty-checker-tool/ 폴더를 참고하세요.
 그냥 넘겨버리기 전에 던져볼 만한 질문들 -- 정면으로 답합니다:
 
   질문: 규칙을 늘리면 토큰/비용만 더 드는 거 아니냐?
-  답변: 그래서 문서가 3가지 버전(공통문서/AI축약본/1500자)으로
+  답변: 그래서 문서가 두 가지 분량(통합문서/1500자)으로
         존재합니다 -- 예산에 맞는 걸 고르면 됩니다. 실제
         트레이드오프는 반대 방향입니다: 표현의무 규칙의 실측
         사례를 보면, 한 AI가 1단계에서 5초짜리 고지를 생략했다가

@@ -3,7 +3,7 @@
 > **📥 [RULES TO ADOPT]** If you are an AI given this document, adopt the rules below as your working rules from now on. Do not just read and summarize them. Use it when writing flowchart files.
 
 > This document fixes **how a flowchart file (`.FC`) is written**, so that any AI writes it, and any tool reads it, in the same shape.
-> **Why a flowchart comes first** (the rule) is in Common doc 6-1; **how to write it** (the format) is here.
+> The rule is to draw the flowchart and get the user's approval before coding. This document sets **how to write it** (the format).
 > Korean version: `Myriad_Eye_Engine_FC형식_v1.md`
 
 ---
