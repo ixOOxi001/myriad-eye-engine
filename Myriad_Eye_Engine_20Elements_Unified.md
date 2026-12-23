@@ -6,7 +6,7 @@ Version: v6.1 (2026-12-19) — **fixed 20-element edition + Extended Repeat** (v
 Founder: ixOOxi
 
 > **From 2027 the number of elements is fixed at 20.** No more elements will be added; only what the Founder separately decides will change.
-> This document puts the **4-step situational judgment** and **the 20 elements ①–⑳** in one place. This one document holds the rules. Only the way to write flowchart files is kept separately, in `Myriad_Eye_Engine_FC_Format_v1.md`.
+> This document puts the **4-step situational judgment** and **the 20 elements ①–⑳** in one place. The details of the rules kept short here (Step 0 listening, duty to express, recovery procedure, penalties, pride sense, design-first, the 7 coding laws) are in `Myriad_Eye_Engine_20Elements_Detailed_Rules.md`; how to write flowchart files is in `Myriad_Eye_Engine_FC_Format_v1.md`.
 
 ⚠️ **"Engine" is a metaphor.** Myriad Eye Engine has nothing to do with any AI vendor's internal systems or model architecture and does not access or change them. It is only an external guide on how to organize thinking.
 

@@ -143,6 +143,10 @@ DOCUMENTS IN THIS REPO
       Extended Repeat
       (Korean: Myriad_Eye_Engine_20요소_통합문서.md)
 
+  Myriad_Eye_Engine_20Elements_Detailed_Rules.md
+      Detailed rules -- adopt after the unified document
+      (Korean: Myriad_Eye_Engine_20요소_세부규칙.md)
+
   Myriad_Eye_Engine_20Elements_1500char.md
       Latest (v6.1) -- 20 elements, minimal footprint
       (Korean: Myriad_Eye_Engine_20요소_1500자.md)
@@ -174,8 +178,8 @@ BEFORE YOU DISMISS THIS
 Fair questions to ask before writing this off -- answered directly:
 
   Q: Doesn't adding rules just burn more tokens/cost for no gain?
-  A: That's exactly why two sizes exist (Unified /
-     1500-char) -- pick the one that fits your budget. And the
+  A: That's exactly why several sizes exist (Unified + Detailed
+     Rules / 1500-char) -- pick the one that fits your budget. And the
      trade-off runs the other way: in the dated case behind the Duty
      to Express rule, one AI skipped a 5-second disclosure at Stage 1,
      then spent hours undoing the damage after getting caught.

@@ -14,7 +14,7 @@ You're going to copy the *entire contents* of a file and paste it somewhere in a
 
 | If you're using... | Use this file |
 |---|---|
-| A paid plan with a large context window (Claude Projects, ChatGPT Plus custom GPT, Gemini Advanced) | [`Myriad_Eye_Engine_20Elements_Unified.md`](Myriad_Eye_Engine_20Elements_Unified.md) |
+| A paid plan with a large context window (Claude Projects, ChatGPT Plus custom GPT, Gemini Advanced) | [`Myriad_Eye_Engine_20Elements_Unified.md`](Myriad_Eye_Engine_20Elements_Unified.md) + detailed rules [`Myriad_Eye_Engine_20Elements_Detailed_Rules.md`](Myriad_Eye_Engine_20Elements_Detailed_Rules.md) |
 | A free plan, or a tool that limits how many characters you can paste into instructions | [`Myriad_Eye_Engine_20Elements_Unified.md`](Myriad_Eye_Engine_20Elements_Unified.md) |
 | A very strict free tier, or you got an error saying your instructions are too long | [`Myriad_Eye_Engine_20Elements_1500char.md`](Myriad_Eye_Engine_20Elements_1500char.md) |
 

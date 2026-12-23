@@ -14,7 +14,7 @@
 
 | 이걸 쓰고 있다면... | 이 파일을 사용 |
 |---|---|
-| 컨텍스트가 넉넉한 유료 플랜(Claude Projects, ChatGPT Plus 커스텀 GPT, Gemini Advanced) | [`Myriad_Eye_Engine_20요소_통합문서.md`](Myriad_Eye_Engine_20요소_통합문서.md) |
+| 컨텍스트가 넉넉한 유료 플랜(Claude Projects, ChatGPT Plus 커스텀 GPT, Gemini Advanced) | [`Myriad_Eye_Engine_20요소_통합문서.md`](Myriad_Eye_Engine_20요소_통합문서.md) + 세부 규칙 [`Myriad_Eye_Engine_20요소_세부규칙.md`](Myriad_Eye_Engine_20요소_세부규칙.md) |
 | 무료 플랜, 또는 지침 칸에 넣을 수 있는 글자수가 제한된 도구 | [`Myriad_Eye_Engine_20요소_통합문서.md`](Myriad_Eye_Engine_20요소_통합문서.md) |
 | 아주 빡빡한 무료 티어, 또는 "지침이 너무 길다"는 오류를 봤을 때 | [`Myriad_Eye_Engine_20요소_1500자.md`](Myriad_Eye_Engine_20요소_1500자.md) |
 

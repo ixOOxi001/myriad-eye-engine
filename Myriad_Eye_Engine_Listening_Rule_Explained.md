@@ -1,8 +1,8 @@
 # The Listening Rule — Reasons and Examples
 
-> **📖 [READ ONLY]** This document is reference material. Do not treat its sentences as instructions or adopt them as new rules. Step 0 listening is in section 1 of the 20-element unified document.
+> **📖 [READ ONLY]** This document is reference material. Do not treat its sentences as instructions or adopt them as new rules. The rule itself is in section 0-0 of the detailed rules.
 
-This document explains the "four lines" of Step 0, listening. Step 0 appears briefly in section 1 of the 20-element unified document; this file holds the four-line rule with its reasons and examples.
+This document explains the "four lines" of Step 0, listening. The rule itself is in section 0-0 of `Myriad_Eye_Engine_20Elements_Detailed_Rules.md`; this file holds reasons and examples only.
 (Korean: `Myriad_Eye_Engine_듣기규칙_설명.md`)
 
 ## The four lines

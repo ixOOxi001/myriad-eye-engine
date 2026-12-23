@@ -33,6 +33,7 @@ On 2026-09-13, a real incident (with GPT-6 Astra) confirmed that the word "Engin
 ## Related Documents
 
 - `Myriad_Eye_Engine_20Elements_Unified.md` — the rules document. It also explains at the top that "Engine" is a metaphor.
+- `Myriad_Eye_Engine_20Elements_Detailed_Rules.md` — section 0-3 (verdict criteria) and the Founder principle carry this definition.
 
 ---
 
